@@ -1,0 +1,63 @@
+ogrenciler= [{
+    'isim': 'ali',
+    'yas': 21,
+    'cinsiyet': 'erkek',
+    'd_yeri': 'samsun',
+
+},
+
+{
+    'isim': 'asli',
+    'yas': 27,
+    'cinsiyet': 'kadin',
+    'd_yeri': 'ist',
+
+}]
+
+
+
+
+ogrenciler= {
+    'isim': 'ali',
+    'yas': 21,
+    'cinsiyet': 'erkek',
+    'd_yeri': 'samsun',
+
+}
+
+szl = {
+    'isim': 'asli',
+    'yas': 27,
+    'cinsiyet': 'kadin',
+    'd_yeri': 'ist',
+
+}
+for i in szl.values():
+    print(i)
+
+print(szl['isim'])
+
+from abc import *
+ for i in ogrenciler:
+    if i['cinsiyet']=='kadın'and i['yas']<20:
+        
+       print(i)
+
+
+
+
+
+
+
+
+from trc import*
+sayac = 0
+for bilgi in bilgiler:
+   sayac+=1
+   try:
+       print(bilgi['status'])
+   except:
+       pass
+   print(sayac)
+
+
